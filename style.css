@@ -1,0 +1,144 @@
+/* ── RESET ── */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ── BODY ── */
+body {
+    font-family: Georgia, serif;
+    background-color: #ffffff;
+    color: #1c1714;
+    font-size: 16px;
+}
+
+/* ── MENU ── */
+.menu {
+    background-color: #ffffff;
+    width: 100%;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+
+    border-bottom: 1px solid #e0e0e0;
+
+    padding-left: 10px;
+}
+
+.menu-left {
+    display: flex;
+    gap: 20px;
+}
+
+.menu-left a {
+    color: #888888;   /* cinza */
+    opacity: 0.75;   /* transparência */
+
+    text-decoration: none;
+    font-size: 0.75rem;
+
+    transition: 0.2s;
+}
+
+.menu-left a:hover {
+    opacity: 1;
+}
+
+/* ── HEADER ── */
+.header {
+    width: 100%;
+    padding: 3rem 5%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: #1c1714;
+    line-height: 1.4;
+}
+
+/* ── SECÇÃO ── */
+.secao {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 3rem 5%;
+    gap: 5%;
+    border-bottom: 1px solid #e0e0e0;
+    min-height: 200px;
+}
+
+/* foto à direita (padrão: texto esquerda) */
+.secao .secao-foto {
+    order: 2;
+}
+
+.secao .secao-texto {
+    order: 1;
+}
+
+/* foto à esquerda (com classe inverter) */
+.secao.inverter .secao-foto {
+    order: 1;
+}
+
+.secao.inverter .secao-texto {
+    order: 2;
+}
+
+/* ── FOTO ── */
+.secao-foto {
+    width: 40%;
+    flex-shrink: 0;
+}
+
+.Foto {
+    width: 80%;
+    height: 500px;
+    aspect-ratio: 4 / 3;
+    background-color: #d0d0d0;
+    object-fit: cover;
+    display: block;
+    border-radius: 20px;
+}
+
+/* ── TEXTO ── */
+.secao-texto {
+    flex: 1;
+}
+
+.secao-texto h2 {
+    font-size: 0.95rem;
+    font-weight: 400;
+    color: #1c1714;
+    line-height: 1.5;
+    margin-bottom: 0.5rem;
+}
+
+.secao-texto p {
+    font-size: 0.8rem;
+    color: #888888;
+    line-height: 1.7;
+}
+
+/* ── RODAPÉ ── */
+.rodape {
+    background-color: #d0d0d0;
+    width: 100%;
+    padding: 2rem 5%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.rodape-credito {
+    color: #555555;
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-align: right;
+}
